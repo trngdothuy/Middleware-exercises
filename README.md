@@ -1,3 +1,5 @@
+## Exercise 1
+
 ### Write a tiny Express application. You must write two separate middlewares.
 
 #### Requirements:
@@ -35,3 +37,13 @@ You are authenticated as Ahmed.
 
 You have requested information about 1 subject: Bees.
 ```
+
+## Exercise 2
+
+Make a copy of your previous middleware application.
+
+Delete the middleware you wrote that handles the JSON request POST body.
+
+Switch to instead the JSON middleware built in to Express.
+
+Debug why the curl command suggested in the previous exercise doesn’t work. Fix this problem by modifying the curl command.
